@@ -2,7 +2,7 @@
 
 A modern, high-performance portfolio showcasing innovative projects and technical expertise with smooth animations, dark/light themes, and seamless user experience.
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://www.muhannadalsrahen.dev/)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://www.muhannadalsraheen.me/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![React](https://img.shields.io/badge/React-19.2-61DAFB?logo=react)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript)](https://www.typescriptlang.org/)
@@ -65,7 +65,7 @@ A modern, high-performance portfolio showcasing innovative projects and technica
 
 ## 🚀 Live Demo
 
-**[Visit Portfolio →](https://www.muhannadalsrahen.dev/)**
+**[Visit Portfolio →](https://www.muhannadalsraheen.me/)**
 
 Experience the live version with all features, animations, and interactions.
 
@@ -310,7 +310,7 @@ Contributions, issues, and feature requests are welcome!
 
 **Muhannad Al-Srahen**
 
-- 🌐 Website: [muhannadalsrahen.dev](https://www.muhannadalsrahen.dev)
+- 🌐 Website: [muhannadalsraheen.me](https://www.muhannadalsraheen.me)
 - 📧 Email: [muhannadalsrahen@gmail.com](mailto:muhannadalsrahen@gmail.com)
 - 💼 LinkedIn: [muhannad-alsraheen](https://www.linkedin.com/in/muhannad-alsraheen)
 - 🐙 GitHub: [MuhannadAl-Srahen](https://github.com/MuhannadAl-Srahen)
