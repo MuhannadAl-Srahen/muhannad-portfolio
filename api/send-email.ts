@@ -30,9 +30,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     // Send email using Resend
     const { data, error } = await resend.emails.send({
-      // Resend only sends from domains verified in its dashboard. Keep the old domain
-      // here until muhannadalsraheen.me is verified in Resend, then switch this address.
-      from: 'Muhannad <mail@muhannadalsrahen.dev>',
+      // Must be a domain that is verified in the Resend dashboard
+      from: 'Muhannad <mail@muhannadalsraheen.me>',
       to: 'muhannadalsrahen@gmail.com',
       replyTo: email,
       subject: subject || `New message from ${name}`,
